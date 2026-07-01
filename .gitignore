@@ -1,0 +1,4 @@
+# a base é gerada localmente, não versionada
+atendimentos.csv
+__pycache__/
+.ipynb_checkpoints/
